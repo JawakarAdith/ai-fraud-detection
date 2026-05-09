@@ -1,0 +1,22 @@
+artifact_path: file:C:/Agentic Project/ai-fraud-detection/notebooks/mlruns/1/models/m-d90a75f35b234fc69077dc8ed32ece6f/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.3
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.11.1
+model_id: m-d90a75f35b234fc69077dc8ed32ece6f
+model_size_bytes: 314629
+model_uuid: m-d90a75f35b234fc69077dc8ed32ece6f
+prompts: null
+run_id: 0bfaa57945404f5a84ecd7f99b9e96e6
+utc_time_created: '2026-05-07 03:26:29.755537'

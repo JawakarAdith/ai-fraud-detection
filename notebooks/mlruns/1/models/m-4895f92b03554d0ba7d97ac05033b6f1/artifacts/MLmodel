@@ -1,0 +1,23 @@
+artifact_path: file:C:/Agentic Project/ai-fraud-detection/notebooks/mlruns/1/models/m-4895f92b03554d0ba7d97ac05033b6f1/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-4895f92b03554d0ba7d97ac05033b6f1
+model_size_bytes: 1216
+model_uuid: m-4895f92b03554d0ba7d97ac05033b6f1
+prompts: null
+run_id: 0bfde8d6478a41179f5ae279930e87ef
+utc_time_created: '2026-05-07 03:25:54.628515'
